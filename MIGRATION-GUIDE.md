@@ -98,3 +98,8 @@ mvn spring-boot:run
 | Dépendance | eureka-client | consul-discovery |
 | Port UI | 8761 | 8500 |
 | Health Check | HTTP | HTTP, TCP, TTL |
+
+## Auteur
+
+**Radim Yassine** - Migration et refactorisation du projet vers Consul
+
